@@ -93,11 +93,14 @@ More metrics (RMSE, MAE, MAPE, train and validation scores) are in the notebook.
 
 ## Presentation
 
-I made a presentation to explain this project: [docs/presentation_tr.pdf](docs/presentation_tr.pdf) (in Turkish).
+I made a presentation to explain this project:
 
-It explains the data, the methods, the metrics and how RNN, LSTM and GRU work.
+- [English](docs/presentation_en.pdf)
+- [Turkish](docs/presentation_tr.pdf) (original)
 
-> **Note:** Some numbers in the presentation come from a different run, so a few RMSE and MAE values are not the same as in the notebook. The notebook and the tables in this README show the final results.
+The two files have the same slides. They explain the data, the methods, the metrics and how RNN, LSTM and GRU work.
+
+> **Note:** Some numbers in the presentation come from a different run, so a few RMSE and MAE values are not the same as in the notebook. The notebook and the tables in this README show the final results. The plots inside the slides still have Turkish labels.
 
 ## Project structure
 
@@ -107,7 +110,8 @@ junction-traffic-forecasting/
 │   └── traffic_forecasting.ipynb   # all steps and results
 ├── images/                         # plots used in this README
 ├── docs/
-│   └── presentation_tr.pdf         # project presentation (Turkish)
+│   ├── presentation_en.pdf         # project presentation (English)
+│   └── presentation_tr.pdf         # project presentation (Turkish, original)
 ├── data/                           # put traffic.csv here (not in git)
 ├── requirements.txt
 └── README.md
