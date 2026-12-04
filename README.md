@@ -91,6 +91,14 @@ More metrics (RMSE, MAE, MAPE, train and validation scores) are in the notebook.
 
 ![Hybrid model at junction 4](images/hybrid_junction4.png)
 
+## Presentation
+
+I made a presentation to explain this project: [docs/presentation_tr.pdf](docs/presentation_tr.pdf) (in Turkish).
+
+It explains the data, the methods, the metrics and how RNN, LSTM and GRU work.
+
+> **Note:** Some numbers in the presentation come from a different run, so a few RMSE and MAE values are not the same as in the notebook. The notebook and the tables in this README show the final results.
+
 ## Project structure
 
 ```
@@ -98,6 +106,8 @@ junction-traffic-forecasting/
 ├── notebooks/
 │   └── traffic_forecasting.ipynb   # all steps and results
 ├── images/                         # plots used in this README
+├── docs/
+│   └── presentation_tr.pdf         # project presentation (Turkish)
 ├── data/                           # put traffic.csv here (not in git)
 ├── requirements.txt
 └── README.md
