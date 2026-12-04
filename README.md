@@ -94,7 +94,7 @@ More metrics (RMSE, MAE, MAPE, train and validation scores) are in the notebook.
 ## Project structure
 
 ```
-traffic-forecasting/
+junction-traffic-forecasting/
 ├── notebooks/
 │   └── traffic_forecasting.ipynb   # all steps and results
 ├── images/                         # plots used in this README
@@ -106,8 +106,8 @@ traffic-forecasting/
 ## How to run
 
 ```bash
-git clone <this-repo-url>
-cd traffic-forecasting
+git clone https://github.com/ebrarkuz/junction-traffic-forecasting.git
+cd junction-traffic-forecasting
 pip install -r requirements.txt
 # download traffic.csv from Kaggle into data/
 jupyter notebook notebooks/traffic_forecasting.ipynb
